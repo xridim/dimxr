@@ -85,7 +85,7 @@
 
         const viewer = new Viewer({
             container: 'viewer',
-            panorama: 'Street_View_360_trani_vrysi.jpg',
+            panorama: './Street_View_360_trani_vrysi.jpg',
             caption: 'Σέρβου Αρκαδίας - Τρανή Βρύση',
             defaultPitch: animatedValues.pitch.start,
             defaultYaw: animatedValues.yaw.start,
